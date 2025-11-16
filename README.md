@@ -1,3 +1,7 @@
+This is a basic react project using the fundamentals of the react.
+
+Author: Akash Kumar Saw
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
