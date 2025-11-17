@@ -1,9 +1,27 @@
+import darjeeling from "./assets/Darjeeling.jpg";
+import ladakh from "./assets/leh_ladakh.jpg";
+import manali from "./assets/manali.jpg";
+import rishikesh from "./assets/rishikesh.jpg";
+import Udaipur_Rajasthan from "./assets/Udaipur_Rajasthan.jpg";
+import Varanasi from "./assets/Varanasi.jpg";
+import Munnar_Kerala from "./assets/Munnar_Kerala.jpg";
+import Times_Square_NYC from "./assets/Times_Square_NYC.jpg";
+import Greece from "./assets/Greece.jpg";
+import Iceland from "./assets/Iceland.jpg";
+import MountFuzi_Japan from "./assets/MountFuzi_Japan.jpg";
+import Paris from "./assets/Paris.jpg";
+import Singapore from "./assets/Singapore.jpg";
+import Dubai from "./assets/Dubai.jpg";
+import Switzerland from "./assets/Switzerland.jpg";
+
+
+
 export default [
 
      {
         id : 1,
         img : {
-          src: "./src/assets/Darjeeling.jpg",
+          src: darjeeling,
           alt: "Darjeeling"
         },
         LocationName : "West Bengal, India",
@@ -17,7 +35,7 @@ export default [
     {
         id : 2,
         img : {
-          src: "./src/assets/leh_ladakh.jpg",
+          src: ladakh,
           alt: "Ladakh"
         },
         LocationName : "Jammu & Kashmir , INDIA",
@@ -31,7 +49,7 @@ export default [
     {
         id : 3,
         img : {
-          src: "./src/assets/manali.jpg",
+          src: manali,
           alt: "Manali"
         },
         LocationName  : "Himachal Pradesh, India",
@@ -44,7 +62,7 @@ export default [
     {
         id : 4,
         img : {
-          src: "./src/assets/rishikesh.jpg",
+          src: rishikesh,
           alt: "rishikesh"
         },
         LocationName : "Uttarakhand, India",
@@ -57,7 +75,7 @@ export default [
     {
         id : 5,
         img : {
-          src: "./src/assets/Udaipur_Rajasthan.jpg",
+          src: Udaipur_Rajasthan,
           alt: "Udaipur"
         },
         LocationName : "Rajasthan, India",
@@ -70,7 +88,7 @@ export default [
     {
         id : 6,
         img : {
-          src: "./src/assets/Varanasi.jpg",
+          src: Varanasi,
           alt: "Varanasi"
         },
         LocationName : "Uttar Pradesh, India",
@@ -83,7 +101,7 @@ export default [
     {
         id : 7,
         img : {
-         src: "./src/assets/Munnar_Kerala.jpg",
+         src: Munnar_Kerala,
           alt: "Munnar"
         },
          LocationName : "Kerala, India",
@@ -96,7 +114,7 @@ export default [
     {
         id : 8,
         img : {
-          src: "./src/assets/Times_Square_NYC.jpg",
+          src: Times_Square_NYC,
           alt: "Times Square"
         },
         LocationName : "New York, USA ",
@@ -110,7 +128,7 @@ export default [
     {
         id : 9,
         img : {
-          src: "./src/assets/Greece.jpg",
+          src: Greece,
           alt: "Greece"
         },
         LocationName : "Greece",
@@ -124,7 +142,7 @@ export default [
     {
         id : 10,
         img : {
-          src: "./src/assets/Iceland.jpg",
+          src: Iceland,
           alt: "Iceland"
         },
         LocationName : "Europe ",
@@ -138,7 +156,7 @@ export default [
     {
         id : 11,
         img : {
-          src: "./src/assets/MountFuzi_Japan.jpg",
+          src: MountFuzi_Japan,
           alt: "Mount Fuji"
         },
         LocationName : "Japan",
@@ -152,7 +170,7 @@ export default [
     {
         id : 12,
         img : {
-          src: "./src/assets/Paris.jpg",
+          src: Paris,
           alt: "Paris"
         },
         LocationName : "France",
@@ -165,7 +183,7 @@ export default [
     {
         id : 13,
         img : {
-          src: "./src/assets/Singapore.jpg",
+          src: Singapore,
           alt: "Singapore"
         },
         LocationName : "Southeast Asia",
@@ -178,7 +196,7 @@ export default [
     {
         id : 14,
         img : {
-          src: "./src/assets/Dubai.jpg",
+          src: Dubai,
           alt: "Dubai"
         },
         LocationName : "United Arab Emirates",
@@ -191,7 +209,7 @@ export default [
     {
         id : 15,
         img : {
-         src: "./src/assets/Switzerland.jpg",
+         src: Switzerland,
           alt: "Switzerland"
         },
         LocationName : "Europe",
